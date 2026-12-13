@@ -1,14 +1,46 @@
 {
-  "atualizadoEm": "2026-12-12T05:02:40.016Z",
+  "atualizadoEm": "2026-12-13T03:53:40.582Z",
   "destaque": {
-    "titulo": "NBB CAIXA 2026/27 | Mogi Basquete x Flamengo",
+    "titulo": "NBB CAIXA 2026/27 | Mogi Basquete x Botafogo",
     "fonte": "LNB",
     "grupo": "oficial",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LdHI4bGx3dldxSlVwRnk1aDFpMDRILTgtYmVmV1JIMXdHU0NPaTFNby1ad295NTRkS0dYRG96V0RXUjN4T1NqbTJObmtnWWZBb29pVURzT0R1MHhManlHLXNYUURZYnRlclZCNlNKQzRHWGpiOGZjYkl0SQ?oc=5",
-    "quando": "2026-12-11T02:18:27.000Z",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IYmxPUlh0QkVxTXdNOEx1NGlmVmxva0ktZTJ5djc4Y184SkVseUZ2RWdoQmUtV0lUVEc5OE1qVW1Tb0owYzduUWx2UmI5a1QwemJmTUJrQWlNTHQ1OVJCbDQ1VTV2bW54V0lMdjZmWVBJZ3M0bmxNbFQ0TQ?oc=5",
+    "quando": "2026-12-13T01:35:00.000Z",
     "selo": "rio"
   },
   "itens": [
+    {
+      "titulo": "NBB CAIXA 2026/27 | São José Basketball x Flamengo",
+      "fonte": "LNB",
+      "grupo": "oficial",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1OYmRFdG5pcFFuSUdDeXVHdklxdVhrX1ZOR0ZrdWgxdXJQZVhHLW00RW9TQ3hVTzBaSlFYVDY1NjF0eU5UUGRfZXVTV25nbjBiV21SU1daR0J6SjlTN3pjb2ZrZEwxMEpxbFFybEJqdUpSTFNuZUEySUpockhRNkg3OA?oc=5",
+      "quando": "2026-12-12T21:17:59.000Z",
+      "selo": "rio"
+    },
+    {
+      "titulo": "Corinthians 89 x 83 Bauru Basket | Melhores Momentos | NBB CAIXA 2026/27",
+      "fonte": "LNB",
+      "grupo": "oficial",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMl9GcEVCR3NGTkQzMFNWbGdYamY1cllQZlFtamF4YlFPSEtwNE02S193a2VtRzc3SjI2SWZBUHpSMlB6OGlfNy1yeG5lMWstOXB1UXNrRjZwblpSNHdxVmVPX1U0SGh2Z2FBUC1nUTN5RkE3VGQwNjZlUDRqTHdCYV9TU2hpNE92Szh0N1plQXpQa1dRVVRRZVFQNA?oc=5",
+      "quando": "2026-12-12T18:02:32.000Z",
+      "selo": null
+    },
+    {
+      "titulo": "NBB CAIXA 2026/27 | São José Basketball 81 x 80 Flamengo – Liga Nacional de Basquete",
+      "fonte": "LNB",
+      "grupo": "oficial",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSjhtdmVYUjlOMWRoQ2Q3a2htOEVBUXlxbm0ycTVDZVc4YkRzS1lleTNxcWJ1RXdzN205X2NQa2dGUU5pckI4THdMdlZIUzJDazlGaWQ4elc1cVdjcmg1MkdEMGE1Z1VoT1BuOWhKS09wU0h6MDh4UGJNNndadXZScmFLVURMLVE4ZU4w?oc=5",
+      "quando": "2026-12-12T09:12:00.000Z",
+      "selo": "rio"
+    },
+    {
+      "titulo": "Em ação especial, LNB entrega cestas de Natal da Bauducco a crianças do Projeto Basquete Cidadão",
+      "fonte": "LNB",
+      "grupo": "oficial",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMERmYVRpUVN0NnAzOTU2WDRjaGhBbFZBUENjLVFneWFSNnlfWnMwaXdHWXhram1maGZ4R1V6d2pYc183WXBRcmVTVWlUd1RydTFMZndQVC10TWF2LWRVNl9BanhrTXNKbkgtSENFSG13dXVOUGJCRTNyZEFSR0cwcnMxUVo0Qnl4dUtfc1pVeC04clZTZjAzZnlYSUdaaWU0ZUYwOS15R2lhNjU1bm9ZWXVTdE5PV2lCNmp2dm1OSDh1UQ?oc=5",
+      "quando": "2026-12-11T23:16:00.000Z",
+      "selo": null
+    },
     {
       "titulo": "Em grande fase no NBB CAIXA, Unifacisa carimba vaga na Copa Super 8 em busca de título inédito",
       "fonte": "LNB",
@@ -23,30 +55,6 @@
       "grupo": "oficial",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVm5paGxrWmdVT1dtVjNxdTFkTTFJdklrRXpaR180bmxfb3VyUWQ2Y2o0R29rX2pkYmJxNjgzQTdKYzc0U0lNOUd4bDNka1NWVm1LMm5nN3F4R2tWR0hWXy0wQTNpYVd6YXdGejcxbkk4aFRQcmVoNWN2YlNhWUNRT0lhRmpGQQ?oc=5",
       "quando": "2026-12-11T13:08:00.000Z",
-      "selo": null
-    },
-    {
-      "titulo": "Minas Storm sofre contra o Peñarol e é derrotado em estreia da BCLA – Liga Nacional de Basquete",
-      "fonte": "LNB",
-      "grupo": "oficial",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHJRbzBlTXc3MTFjR3VCU3RMQ1daNVozSWFNMFpOMnN3bWlrNUJzWUdtX29GMTRBdUo0MW5PYzJTbW9idzFMRWlFVzM5MXpSeHRybHNEYlJxMFhmZjl5UkEwRTdia3M5eUFvTDJyU0lrd0FNd3poVGw2eTRYZzFWNUdEbDQ5dmpZY2pWaDJyYktsX0EyUUN3S2hNT2M?oc=5",
-      "quando": "2026-12-11T02:16:00.000Z",
-      "selo": null
-    },
-    {
-      "titulo": "Unifacisa 73×59 CAIXA/Brasília | Jogo Condensado | NBB CAIXA 2026/27",
-      "fonte": "LNB",
-      "grupo": "oficial",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnBVODJIdzFXbE5seVRRR0R6R3Jrc3AxQUNUWVAzOExwblo4bFpSYWJfQjJ5eWdPazF2TkMtMEhwNHhNNUpFa1ZfMHk4dXU1ZDhfa3NKTG43ekZtalJxbXpPYjNfM1E4MjVNaEpXYl9QZ3oxc1d5d3BBSjRacGZ5Q0R0S2VqdkhYMWFicF92OHNtZkxsTnc?oc=5",
-      "quando": "2026-12-11T02:05:36.000Z",
-      "selo": null
-    },
-    {
-      "titulo": "Basket Osasco 66 x 65 Caxias do Sul | Melhores Momentos | NBB CAIXA 2026/27",
-      "fonte": "LNB",
-      "grupo": "oficial",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWlNQNDNPUWtOV292N1ppaFBHOC1VdWQ2V3p2cmxPQTFtdERVdFVxOG5NNWtCZVRMdllxLVBLaDJyMHg5OHhST1NndHBKNEpiNnpwYzZHbG96aWpLaTB1Q25qdzFuZEV6bTVSYkN1Q1JudEZXc05XblYwSUN1MlJLSm82LUNXUlBSZTJGRDU5T3d0cVBDVVN2WVY3dmVXN1U?oc=5",
-      "quando": "2026-12-11T02:05:35.000Z",
       "selo": null
     },
     {
@@ -71,14 +79,6 @@
       "grupo": "oficial",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQTVUX0ZPdnY0UUt3dTdpdGYxRjQwLTFJUTVFQmM3U2lqR2k1ZGwwM3c5NUNGaGZvUmdCY1ZPd2t5OE0yS3d5WDlhQ0paT0tKX2dYSGF3b3pUTnh0X3NfSERKUzNJNU0wZjRJS2xJOE9raU15Z1FVX2xVbzlFTkFhTXhJZWJRQQ?oc=5",
       "quando": "2026-12-10T12:41:00.000Z",
-      "selo": null
-    },
-    {
-      "titulo": "Liga Ouro 2026/27 | Basquete Assis 88 x 55 Brusque Basquete",
-      "fonte": "LNB",
-      "grupo": "oficial",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2ZubHM0elROZDNrdzNabHJTcXVlTVRYWjRmNldTR0ZkaUEyQWxvQ3hndnViM01pZ3A5MmZpdHFYYk9Xam1fWlUxWmpSMEFQazVMTkxmVEliRHNxbGV5UFcxNElZQ3NYdUVrNElwdlQyLXBCVHdpaU43T3RDX21aVmxfYWZfeHFnVTJTTVFvRQ?oc=5",
-      "quando": "2026-12-10T12:21:00.000Z",
       "selo": null
     }
   ]
